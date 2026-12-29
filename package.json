@@ -1,0 +1,25 @@
+{
+  "name": "shoupan",
+  "version": "1.0.0",
+  "description": "守盘 (ShouPan) — 面向多 AI 编程协作的零依赖本地项目防丢巡检、Worktree/分身对比、轻量护栏快照与大模型 SSE 流式听诊工作台",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "ai-coding",
+    "git-worktree",
+    "developer-tools",
+    "local-first",
+    "zero-dependency",
+    "snapshot",
+    "llm",
+    "sse"
+  ],
+  "author": "Ntsides",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

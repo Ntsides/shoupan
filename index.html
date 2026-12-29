@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>守盘 · 本地项目防丢工作台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="主导航">
+        <div class="brand"><span class="brand-mark">守</span><div><strong>守盘</strong><small>本地项目防丢工作台</small></div></div>
+        <nav class="nav">
+          <button type="button" class="nav-item is-active" data-action="nav" data-nav="audit" data-view="audit">◉ 防丢巡检</button>
+          <button type="button" class="nav-item" data-action="nav" data-nav="diff" data-view="diff">⇄ 分身与快照</button>
+          <button type="button" class="nav-item" data-action="nav" data-nav="stream" data-view="stream">∿ 流式听诊</button>
+          <button type="button" class="nav-item" data-action="nav" data-nav="ports" data-view="ports">⌗ 本机端口</button>
+        </nav>
+        <p class="sidebar-note">只读巡检，不改你的任何项目。快照与设置只存在 ~/.config/shoupan。</p>
+      </aside>
+      <main class="main">
+        <div id="app" aria-live="polite"></div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
